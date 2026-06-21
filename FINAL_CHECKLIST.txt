@@ -1,0 +1,79 @@
+=============================================================
+✅ ANIMAL PUZZLE KIDS — جاهز للنشر
+=============================================================
+
+📦 الملفات النهائية:
+   D:\animals\animal_puzzle_kids\publish\app-release.aab
+   D:\animals\animal_puzzle_kids\publish\app-release.apk
+
+🔗 سياسة الخصوصية (جاهزة):
+   https://mohammedidrees111111-dotcom.github.io/animal-puzzle-kids-privacy/privacy_policy.html
+
+📋 بيانات المتجر (جاهزة):
+   D:\animals\animal_puzzle_kids\publish\PLAY_STORE_LISTING.txt
+
+📱 AdMob (مدمج):
+   App ID:  ca-app-pub-3878139719615973~5880234402
+   Banner:  ca-app-pub-3878139719615973/1940989399
+   COPPA: ✅ حماية الأطفال (غير مخصص)
+
+=============================================================
+🚀 خطوات النشر (اكملها الآن من المتصفح)
+=============================================================
+
+الخطوة 1: افتح Google Play Console
+   → https://play.google.com/console
+   → سجل دخول بـ mohammedidrees840@gmail.com
+   → ادفع $25 (مرة واحدة) للتسجيل كمطور
+
+الخطوة 2: أنشئ تطبيق جديد
+   → اضغط "Create app"
+   → الاسم: Animal Puzzle Kids
+   → اللغة: English (US)
+   → النوع: App or Game → Game
+
+الخطوة 3: ارفع الـ AAB
+   → اختر الملف: publish\app-release.aab
+   → ستتم الموافقة المبدئية (يمر validation)
+
+الخطوة 4: املأ بيانات المتجر
+   → انسخ النص من PLAY_STORE_LISTING.txt
+   → وصف قصير + وصف طويل
+
+الخطوة 5: سياسة الخصوصية
+   → حط الرابط:
+   https://mohammedidrees111111-dotcom.github.io/animal-puzzle-kids-privacy/privacy_policy.html
+
+الخطوة 6: تصنيف المحتوى
+   → اختر: Everyone
+   → العمر: 5 & under
+   → Designed for Families: YES
+
+الخطوة 7: لقطات الشاشة
+   → شغل التطبيق على هاتفك
+   → صور 4-8 لقطات (بانواع مختلفة)
+   → ارفعها JPEG/PNG
+
+الخطوة 8: قدّم للمراجعة
+   → اضغط "Submit for review"
+   → انتظر 1-3 أيام للموافقة
+
+=============================================================
+💰 بعد النشر
+=============================================================
+
+   ✓ ارجع لـ AdMob
+   ✓ غير حالة التطبيق: "Yes, the app is listed on a store"
+   ✓ أضف رابط المتجر
+   ✓ ابدأ استلام الأرباح
+
+=============================================================
+📊 معلومات الحساب
+=============================================================
+
+   البريد: mohammedidrees840@gmail.com
+   AdMob: apps.admob.com
+   Play Console: play.google.com/console
+   الحزمة: com.animalpuzzle.kids
+   النسخة: 1.0.0
+   الشهادة: upload-keystore.jks (باسورد: animalpuzzle123)

@@ -1,0 +1,98 @@
+==========================================================
+  ANIMAL PUZZLE KIDS — Google Play Console بيانات
+==========================================================
+
+████████████████████████████████████████████████████████
+  معلومات أساسية
+████████████████████████████████████████████████████████
+
+  App name:       Animal Puzzle Kids
+  Short title:    Animal Puzzle Kids
+  Language:       English (United States) en-US
+  App type:       Game
+  Category:       Educational
+  Price:          Free
+
+████████████████████████████████████████████████████████
+  وصف قصير (Short Description)
+████████████████████████████████████████████████████████
+
+Fun drag-and-drop animal puzzles for toddlers! Learn 150+ animal names in English and Arabic with real sounds. Ages 2-5.
+
+████████████████████████████████████████████████████████
+  وصف طويل (Full Description)
+████████████████████████████████████████████████████████
+
+Animal Puzzle Kids - Fun Educational Game for Toddlers (Age 2-5)
+
+A colorful, interactive drag-and-drop puzzle game built specifically for young children. Each level shows an animal emoji with a missing puzzle piece. The child pulls the piece from the side and drops it into the correct spot to complete the animal!
+
+══════════════════════════════════
+  FEATURES
+══════════════════════════════════
+
+  150+ Animals - Lions, tigers, cats, dogs, birds, fish, dinosaurs and many more!
+  Simple Drag & Drop - Large touch targets designed for small fingers (Age 2-5)
+  Unique Puzzle Shapes - Circle, Star, Heart, Diamond, and Zigsaw shapes
+  Real Animal Sounds - 90+ authentic animal sound effects (Roar, Meow, Moo, Ribbit...)
+  Learn Animal Names - English names on the left, Arabic on the right
+  Tap to Hear - Emoji image plays the animal sound, English & Arabic names speak aloud
+  Voice Feedback - Hears "Good job!" / "أحسنت!" when correct, "Try again" / "حاول مرة أخرى" on errors
+  Bilingual - Auto-detects English or Arabic device language
+  No Reading Required - Pure visual gameplay, perfect for pre-readers
+  Learn Mode - Browse all 150 animals in a colorful grid, tap to see + hear each one
+  Screen Always On - No auto-lock while playing (safe for long play sessions)
+
+══════════════════════════════════
+  SAFE FOR KIDS
+══════════════════════════════════
+
+  No data collection — no names, emails, location, or device IDs
+  Works 100% offline — no internet required
+  No ads in gameplay area (banner ad at bottom only — non-personalized, child-safe)
+  COPPA & GDPR compliant
+  Built-in Privacy Policy accessible from the main menu
+
+══════════════════════════════════
+  PARENTS & EDUCATORS
+══════════════════════════════════
+
+  Designed for toddlers and preschoolers aged 2-5
+  Helps develop: hand-eye coordination, visual matching, animal recognition
+  Encourages independent play with simple UI and no text instructions
+  Perfect for home play, travel, and educational settings
+
+████████████████████████████████████████████████████████
+  روابط مهمة
+████████████████████████████████████████████████████████
+
+  Privacy Policy URL:
+  https://mohammedidrees111111-dotcom.github.io/animal-puzzle-kids-privacy/privacy_policy.html
+
+  Contact Email:
+  mohammedidrees840@gmail.com
+
+  Store Listing URL (بعد النشر):
+  https://play.google.com/store/apps/details?id=com.animalpuzzle.kids
+
+████████████████████████████████████████████████████████
+  تصنيف المحتوى (Content Rating)
+████████████████████████████████████████████████████████
+
+  Category: Everyone
+  Age range: 5 & under
+  Designed for Families: YES
+  Ads: YES (non-personalized, child-safe banner)
+  In-app purchases: NO
+  Internet: Required only for ads (non-personalized)
+
+████████████████████████████████████████████████████████
+  ملفات النشر
+████████████████████████████████████████████████████████
+
+  AAB file:     publish/app-release.aab      (66.2 MB)
+  Package:      com.animalpuzzle.kids
+  Version:      1.0.0 (versionCode: 1)
+  Signed:       upload-keystore.jks
+  Min Android:  API 21 (Android 5.0)
+  Target:       Latest (Android 15+)
